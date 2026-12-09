@@ -1,9 +1,9 @@
 {
   "upstream": "Repcz/Tool",
   "branch": "X",
-  "commit": "c9ced9b3690b2c96cbcfb26fd99fedaf4b531f02",
-  "committed_at": "2026-12-08T17:44:17Z",
-  "source_url": "https://github.com/Repcz/Tool/commit/c9ced9b3690b2c96cbcfb26fd99fedaf4b531f02",
+  "commit": "38f77bc147acab870c4b9522fa414c5d95b74533",
+  "committed_at": "2026-12-09T09:49:07Z",
+  "source_url": "https://github.com/Repcz/Tool/commit/38f77bc147acab870c4b9522fa414c5d95b74533",
   "rules": {
     "Stash/Rules/AI.list": "bc7f4bdedddee3342f74c12e8dd988455c3126a9",
     "Stash/Rules/APNs.list": "c464ca4df9f8f364ddca2b1712caf53953c07d9b",
